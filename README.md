@@ -144,10 +144,6 @@ boto3>=1.26.0
 requests>=2.28.0
 ```
 
-## 🔗 Live Dashboard
-
-**Tableau Public Dashboard:** [Seattle Crime Analysis Dashboard](https://public.tableau.com/app/profile/samvit.patankar/viz/SeattleCrimeDashboard_17105458776540/Dashboard1)
-
 ## 🤝 Contributing
 
 This project serves as a reference implementation for real-time crime data analysis. Feel free to:
