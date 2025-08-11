@@ -6,6 +6,14 @@ This repository contains a comprehensive real-time data processing pipeline for 
 
 **Data Source:** [Seattle Government Data Portal](https://data.seattle.gov/)
 
+## 📈 Architecture Diagram
+
+![Architecture Diagram](seattle_911_final.drawio.png)
+
+## 📊 Dashboard Preview
+
+![Seattle Crime Dashboard](Data%20Visual%20Seattle%20Crime.png)
+
 ## 🏗️ Architecture Overview
 
 The project implements a real-time streaming architecture using AWS services and Apache Kafka:
@@ -135,14 +143,6 @@ kafka-python>=2.0.0
 boto3>=1.26.0
 requests>=2.28.0
 ```
-
-## 📈 Architecture Diagram
-
-![Architecture Diagram](seattle_911_final.drawio.png)
-
-## 📊 Dashboard Preview
-
-![Seattle Crime Dashboard](Data%20Visual%20Seattle%20Crime.png)
 
 ## 🔗 Live Dashboard
 
